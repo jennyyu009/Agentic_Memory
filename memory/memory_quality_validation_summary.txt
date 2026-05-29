@@ -1,0 +1,25 @@
+Memory quality validation summary
+========================================
+
+total_rows: 500
+required_columns_present: True
+missing_required_columns: []
+memory_type_distribution: {'correct': 260, 'noisy': 139, 'outdated': 76, 'incorrect': 25}
+validation_status_distribution: {'verified': 500}
+empty_memory_rows: 0
+meaningful_memory_rows: 500
+memory_type_valid_rows: 500
+timestamp_valid_rows: 500
+similarity_score_valid_rows: 500
+rank_valid_rows: 500
+score_min: 0.7106122970581055
+score_max: 0.962325394153595
+score_mean: 0.8219955838918686
+
+Notes:
+- Validated memory content using rule-based checks aligned with the project memory types.
+- Correct memories were checked for explicit support of the ground-truth answer.
+- Incorrect/outdated memories were checked for wrong or stale asserted answers.
+- Noisy memories were checked for related but vague/incomplete wording.
+- Timestamp reasonableness was checked using 2026-05-10 as the reference date.
+- memory_similarity_score was validated as a numeric cosine-like score in [-1, 1] and paired with memory_rank=1. Exact BGE re-embedding was not recomputed in this validation run.

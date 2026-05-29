@@ -1,0 +1,17 @@
+Additional 500 memory quality validation summary
+================================================
+
+rows: 500
+combined_rows: 1000
+memory_type_distribution: {'correct': 125, 'incorrect': 125, 'outdated': 125, 'noisy': 125}
+combined_memory_type_distribution: {'correct': 385, 'noisy': 264, 'outdated': 201, 'incorrect': 150}
+validation_status_distribution: {'verified': 500}
+manual_review_count: 0
+score_min: 0.6678217053413391
+score_max: 0.9724745750427246
+score_mean: 0.8046139271259308
+
+Notes:
+- Additional rows use HotpotQA distractor train[500:1000] and query IDs q_00500 through q_00999.
+- memory_similarity_score is query-memory cosine similarity from normalized BAAI/bge-base-en-v1.5 embeddings.
+- The additional 500 rows are intentionally balanced across correct, incorrect, outdated, and noisy memory types.

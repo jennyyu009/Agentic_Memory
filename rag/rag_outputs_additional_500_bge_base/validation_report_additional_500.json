@@ -1,0 +1,21 @@
+{
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "num_additional_examples": 500,
+  "combined_top1_rows": 1000,
+  "combined_verified_rows": 1000,
+  "num_clean_documents": 4910,
+  "num_chunks": 4966,
+  "top_k": 5,
+  "chunk_size_words": 300,
+  "chunk_overlap_words": 60,
+  "additional_status_counts": {
+    "verified": 245,
+    "weak_or_incomplete_retrieval": 241,
+    "retrieval_failure": 14
+  },
+  "additional_failure_or_weak_count": 255,
+  "source_counts": {
+    "HotpotQA/Wikipedia": 500
+  },
+  "document_similarity_score_definition": "Cosine similarity / inner product between normalized BAAI/bge-base-en-v1.5 query embedding and normalized retrieved document chunk embedding."
+}

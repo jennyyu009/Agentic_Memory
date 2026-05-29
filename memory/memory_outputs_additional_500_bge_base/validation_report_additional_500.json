@@ -1,0 +1,29 @@
+{
+  "memory_store_rows": 2000,
+  "retrieval_rows": 500,
+  "retrieval_distribution": {
+    "correct": 125,
+    "incorrect": 125,
+    "outdated": 125,
+    "noisy": 125
+  },
+  "schema": [
+    "query_id",
+    "query",
+    "ground_truth_answer",
+    "retrieved_memory",
+    "memory_type",
+    "memory_timestamp",
+    "memory_similarity_score",
+    "memory_rank",
+    "memory_id"
+  ],
+  "candidate_memory_distribution": {
+    "correct": 500,
+    "incorrect": 500,
+    "outdated": 500,
+    "noisy": 500
+  },
+  "memory_similarity_score_definition": "Cosine similarity / inner product between normalized BAAI/bge-base-en-v1.5 query embedding and normalized retrieved_memory embedding.",
+  "manual_review_count": 0
+}

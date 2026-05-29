@@ -1,0 +1,19 @@
+Additional 500 RAG retrieval quality validation summary
+========================================================
+
+rows: 500
+combined_rows: 1000
+rank_counts: {1: 500}
+score_min: 0.5806543231010437
+score_max: 0.9376639127731323
+score_mean: 0.7471494737863541
+source_counts: {'HotpotQA/Wikipedia': 500}
+same_context_counts: {True: 487, False: 13}
+status_counts: {'verified': 245, 'weak_or_incomplete_retrieval': 241, 'retrieval_failure': 14}
+answer_supported_count: 248
+
+Notes:
+- Additional rows use HotpotQA distractor train[500:1000] and query IDs q_00500 through q_00999.
+- Retrieval setup matches the first 500: BAAI/bge-base-en-v1.5, FAISS IndexFlatIP, TOP_K=5, 300-word chunks, 60-word overlap.
+- document_similarity_score is query-document cosine similarity from normalized BGE embeddings.
+- Weak/failure cases are listed in rag_retrieval_failure_notes_additional_500.csv.

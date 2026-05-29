@@ -1,0 +1,20 @@
+RAG retrieval quality validation summary
+========================================
+
+rows: 500
+missing_values_by_required_col: {'query_id': 0, 'query': 0, 'ground_truth_answer': 0, 'retrieved_document': 0, 'document_title': 0, 'document_similarity_score': 0, 'document_rank': 0, 'source': 0, 'chunk_id': 0, 'doc_id': 0}
+rank_counts: {1: 500}
+score_min: 0.5676593780517578
+score_max: 0.898109495639801
+score_mean: 0.7429786903858184
+source_counts: {'HotpotQA/Wikipedia': 500}
+same_context_counts: {True: 489, False: 11}
+status_counts: {'weak_or_incomplete_retrieval': 252, 'verified': 243, 'retrieval_failure': 5}
+answer_supported_count: 243
+
+Validation rules:
+- answer_supported_by_document = True if normalized ground-truth answer appears in retrieved document/title, or all non-stopword answer tokens appear.
+- query_document_overlap_ratio = content-word overlap between query and retrieved document/title.
+- verified = answer supported + relevant + valid score + rank 1 + metadata present.
+- weak_or_incomplete_retrieval = relevant document but exact/lexical ground-truth answer not found.
+- retrieval_failure = low relevance and/or not same-query context, with failure notes.
